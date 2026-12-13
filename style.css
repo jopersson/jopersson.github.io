@@ -60,13 +60,15 @@ nav ul a:hover, nav ul a.active { color: var(--text); }
   object-position: center;
 }
 .talks-photo-banner {
+  width: 100%;
+  max-width: var(--max);
+  margin-left: auto;
+  margin-right: auto;
   background: var(--bg);
 }
 .talks-photo-banner img {
   width: 100%;
-  max-width: 1024px;
   height: auto;
-  margin: 0 auto;
   object-fit: contain;
 }
 .banner-credit { max-width: var(--max); margin: 0.3rem auto 0; padding: 0 1.5rem; font-size: 0.62rem; color: #707070; text-align: left; letter-spacing: 0.02em; }
